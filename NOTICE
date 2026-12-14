@@ -1,0 +1,23 @@
+Auckland's 53 volcanoes. Copyright 2026 Craig Muldoon. Made with Plotlay (https://www.getplotlay.com).
+
+DATA (data/, raw/)
+  Vent points: (c) OpenStreetMap contributors, natural=volcano, Open Database License (ODbL) 1.0; Hampton Park and the
+  Puhinui craters from the middle of Auckland Council's Outstanding Natural Features overlay (Auckland Unitary Plan),
+  CC BY 4.0.
+  Names: New Zealand Gazetteer, Toitū Te Whenua Land Information New Zealand, CC BY 4.0.
+  Ages: Hopkins, J.L. and others (2021), Auckland Volcanic Field magmatism, volcanism, and hazard: a review, New Zealand
+  Journal of Geology and Geophysics 64 (2-3), 213-234, as tabled on Wikipedia
+  (https://en.wikipedia.org/wiki/Auckland_volcanic_field). Rangitoto's first eruption, about 600 years ago: GNS Science.
+  Heights (summit_m): Toitū Te Whenua Land Information New Zealand, New Zealand LiDAR 1 m DEM, CC BY 4.0.
+  People and dwellings: Stats NZ, 2023 Census totals by topic for individuals and for dwellings by statistical area 1,
+  and Statistical Area 1 2023, CC BY 4.0.
+  data/ is shared under the ODbL (LICENSE-DATA). Please credit: "OpenStreetMap contributors (ODbL); Stats NZ and
+  Toitū Te Whenua LINZ (CC BY 4.0); Plotlay". Not endorsed by Stats NZ, LINZ, GNS Science or Auckland Council.
+
+VISUALS (visuals/)
+  Creative Commons Attribution 4.0. Keep this credit with them: "Plotlay (getplotlay.com). People: Stats NZ, CC BY 4.0.
+  Terrain: Toitū Te Whenua LINZ 1 m LiDAR DEM through Mapterhorn, CC BY 4.0. Map and vents: (c) OpenStreetMap
+  contributors, ODbL, Protomaps."
+
+CODE (scripts/)
+  MIT License (LICENSE).

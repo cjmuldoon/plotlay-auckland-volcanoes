@@ -1,0 +1,24 @@
+{
+ "within_any_vent": {
+  "1km": {
+   "people": 240645,
+   "dwellings": 97500
+  },
+  "2km": {
+   "people": 595980,
+   "dwellings": 227454
+  },
+  "5km": {
+   "people": 1010298,
+   "dwellings": 367887
+  }
+ },
+ "auckland_region_people_2023": 1656486,
+ "share_of_region": {
+  "1km": 14.5,
+  "2km": 36.0,
+  "5km": 61.0
+ },
+ "centres": 53,
+ "dated": 51
+}

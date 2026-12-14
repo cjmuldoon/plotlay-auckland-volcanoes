@@ -1,0 +1,54 @@
+key,name,lat,lng,age,age_ka,summit_m,people_1km,people_2km,people_5km,dwellings_1km,dwellings_2km,dwellings_5km,vent
+V01,Albert Park,-36.851485,174.766195,145.0 ± 4.0 thousand years,145,50,31065,54054,172686,20586,34050,82479,OpenStreetMap node/373577307
+V02,Ash Hill,-37.002581,174.867496,31.8 ± 0.4 thousand years,31.8,27,273,13308,180294,153,4053,51036,OpenStreetMap node/8821196250
+V03,Boggust Park,-36.955038,174.81358,130+ thousand years,130,15,12195,32019,134613,2616,7674,40029,OpenStreetMap node/4267889612
+V04,Cemetery Crater,-36.989654,174.841173,Undated,,32,7740,24135,151278,2085,7233,41076,OpenStreetMap node/9335947702
+V05,Crater Hill,-36.986069,174.826732,30.4 ± 0.8 thousand years,30.4,37,2235,21909,125031,543,5760,34476,OpenStreetMap node/4267891925
+V06,Grafton,-36.864533,174.770397,106.5 thousand years,106.5,86,11442,60090,204198,5586,32940,94518,OpenStreetMap node/10274565545
+V07,Hampton Park,-36.953048,174.89749,57.0 ± 32.0 thousand years,57,43,3069,21828,168486,828,6081,50685,Auckland Council ONF
+V08,Kohuora,-36.978711,174.842842,33.7 ± 2.4 thousand years,33.7,35,13875,40698,158613,4128,12204,43590,OpenStreetMap node/9335948650
+V09,Māngere Lagoon,-36.956766,174.777958,59.5 thousand years,59.5,9,3603,18354,90537,1080,5511,27231,OpenStreetMap node/636062606
+V10,Matanginui / Green Mount,-36.939811,174.898484,19.6 ± 6.6 thousand years,19.6,72,3189,18057,165120,1197,5946,50919,OpenStreetMap node/10220673890
+V11,Matukutūreia / McLaughlins Mountain,-37.013322,174.845915,48.0 ± 3.0 thousand years,48,68,1038,4782,113889,6,1023,32991,OpenStreetMap node/801469790
+V12,Matukutūruru (Wiri Mountain),-37.006837,174.858642,30.1–31.0 thousand years,30.1,48,1275,9657,158988,141,2298,45582,OpenStreetMap node/8821196249
+V13,Maungakiekie / One Tree Hill,-36.899995,174.78178,67.0 ± 12.0 thousand years,67,181,4935,39273,201504,2052,15291,79932,OpenStreetMap node/260373266
+V14,Maungarahiri / Little Rangitoto,-36.875451,174.809676,24.6 ± 0.6 thousand years,24.6,69,8991,29637,195246,3483,11667,84792,OpenStreetMap node/10274565543
+V15,Maungarei / Mount Wellington,-36.892045,174.846594,10.0 ± 1.0 thousand years,10,135,6357,32346,166443,2631,12432,64587,OpenStreetMap node/283527920
+V16,Maungataketake (Elletts Mountain),-36.994213,174.747373,88.9 ± 4.8 thousand years,88.9,24,0,336,7821,0,96,1902,OpenStreetMap node/7783184518
+V17,Maungauika (North Head),-36.827709,174.812357,87.5 ± 15.2 thousand years,87.5,65,1776,6225,69153,855,2796,33675,OpenStreetMap node/3453422288
+V18,Maungawhau / Mount Eden,-36.877172,174.764286,28.0 ± 0.6 thousand years,28,196,9984,43200,240987,4233,18249,107961,OpenStreetMap node/258927248
+V19,Motukorea (Browns Island),-36.829216,174.894911,24.4 ± 0.6 thousand years,24.4,67,0,0,18342,0,0,7404,OpenStreetMap node/4305611707
+V20,Mount Robertson / Sturges Park,-36.948438,174.841899,24.3 ± 0.8 thousand years,24.3,27,7767,22776,163740,2625,7212,47442,OpenStreetMap node/9335948651
+V21,Ōhinerau / Mount Hobson,-36.878287,174.78745,34.2 ± 1.8 thousand years,34.2,143,7767,33381,231030,3003,13506,105534,OpenStreetMap node/60667163
+V22,Ōhuiarangi / Pigeon Mountain,-36.888808,174.903523,23.4 ± 0.8 thousand years,23.4,56,10707,29817,125970,3654,10734,45636,OpenStreetMap node/1699434037
+V23,Ōrākei Basin,-36.86653,174.813696,126.0 ± 6.0 thousand years,126,5,5166,27318,175083,2157,11031,78099,OpenStreetMap node/373577136
+V24,Ōtāhuhu / Mount Richmond,-36.932124,174.839735,30.2 ± 4.2 thousand years,30.2,48,5211,17250,154437,1914,5904,50979,OpenStreetMap node/7262138178
+V25,Ōtuataua,-36.985853,174.75406,24.2 ± 1.8 thousand years,24.2,38,336,336,23235,96,96,6180,OpenStreetMap node/1124640706
+V26,Ōwairaka / Te Ahi-kā-a-Rakataura / Mount Albert,-36.890526,174.72021,119.2 ± 5.6 thousand years,119.2,134,10554,45033,227055,3858,16623,86073,OpenStreetMap node/60667160
+V27,Puhinui Craters,-37.013381,174.83506,Undated,,25,27,1065,94296,12,18,26259,Auckland Council ONF
+V28,Pūkaki Lagoon,-36.982856,174.810274,45+ thousand years,45,7,5529,21564,105180,1308,5196,28536,OpenStreetMap node/291669524
+V29,Pukeiti,-36.983762,174.757213,23.7 thousand years,23.7,35,336,411,29904,96,144,8022,OpenStreetMap node/1124640710
+V30,Pukekawa (Auckland Domain),-36.858075,174.77566,106.0 ± 8.0 thousand years,106,79,11868,55410,189318,5634,33111,88887,OpenStreetMap node/259132711
+V31,Puketāpapa / Pukewīwī / Mount Roskill,-36.91264,174.737285,105.3 ± 6.2 thousand years,105.3,108,8052,41340,191382,2715,13716,71289,OpenStreetMap node/291966856
+V32,Pukewairiki,-36.943938,174.865362,130+ thousand years,130,35,1257,18642,169800,378,5511,51882,OpenStreetMap node/9335948652
+V33,Lake Pupuke,-36.780147,174.765544,193.2 ± 5.6 thousand years,193.2,5,5076,20070,114969,2634,9294,44727,OpenStreetMap node/10274565548
+V34,Rangitoto,-36.786688,174.858159,About 600 years (first eruption),0.62,259,0,0,42,0,0,237,OpenStreetMap node/722148208
+V35,Rarotonga / Mount Smart,-36.916325,174.813273,20.1 ± 0.2 thousand years,20.1,36,723,18135,162555,357,7437,60330,OpenStreetMap node/7076653035
+V36,Styaks Swamp,-36.936086,174.901087,19.1 thousand years,19.1,56,4497,19488,160401,1764,6759,49968,OpenStreetMap node/10220673892
+V37,Takaroro / Mount Cambria,-36.824611,174.801958,42.3 ± 22.0 thousand years,42.3,80,5493,11871,77640,2487,5013,41538,OpenStreetMap node/10274533399
+V38,Takarunga / Mount Victoria,-36.826467,174.798926,34.8 ± 4.0 thousand years,34.8,82,6114,11751,88662,2625,4953,47469,OpenStreetMap node/60667211
+V39,Taurere / Taylor Hill,-36.864568,174.870133,30.2 ± 0.2 thousand years,30.2,57,8241,26331,107217,3015,9882,41484,OpenStreetMap node/301325728
+V40,Te Apunga-o-Tainui / McLennan Hills,-36.929456,174.846397,41.3 ± 2.4 thousand years,41.3,42,6450,17106,145719,2214,5955,48378,OpenStreetMap node/10274565542
+V41,Te Hopua-a-Rangi / Gloucester Park,-36.930551,174.783401,31.0 thousand years,31,11,1833,18831,136608,984,7941,47709,OpenStreetMap node/10274565541
+V42,Te Kopua Kai-a-Hiku / Panmure Basin,-36.904544,174.849897,25.2 ± 1.8 thousand years,25.2,10,6336,27219,149613,2511,10068,56685,OpenStreetMap node/660567150
+V43,Te Kopua-o-Matakamokamo / Tank Farm,-36.80184,174.753505,181.0 ± 2.0 thousand years,181,25,4542,22248,124803,2076,9354,50760,OpenStreetMap node/10023457342
+V44,Onepoto Basin,-36.808586,174.750072,187.6 thousand years,187.6,37,5469,18189,139437,2022,7644,63207,OpenStreetMap node/10274565547
+V45,Te Kōpuke / Tītīkōpuke / Mount St John,-36.883278,174.779611,75.3 ± 3.4 thousand years,75.3,126,8556,34992,239838,3210,13911,107901,OpenStreetMap node/7281225914
+V46,Te Motu-a-Hiaroa (Puketutu Island),-36.965041,174.747666,29.8 ± 4.4 thousand years,29.8,65,0,39,44412,0,18,13482,OpenStreetMap node/393122653
+V47,Te Pane-o-Mataaho / Te Ara Pueru / Māngere Mountain,-36.949573,174.782808,59.0 ± 20.0 thousand years,59,106,7518,18687,110148,2424,5814,34395,OpenStreetMap node/317885221
+V48,Te Pou Hawaiki,-36.88269,174.766062,28.0+ thousand years,28,96,9237,42057,253515,3618,16785,112368,OpenStreetMap node/10274565544
+V49,Puke o Tara (Ōtara Hill),-36.94696,174.898503,56.5 thousand years,56.5,37,3210,20322,170475,942,6189,51411,OpenStreetMap node/8080204312
+V50,Te Tātua-a-Riukiuta (Three Kings),-36.902981,174.754755,31.0 ± 1.8 thousand years,31,129,11037,43377,220110,4182,15717,85350,OpenStreetMap node/289005383
+V51,Te Tauoma / Purchas Hill,-36.887222,174.8475,10.9 ± 0.2 thousand years,10.9,55,5679,30957,161232,2427,11868,63042,OpenStreetMap node/9538820704
+V52,Waitomokia / Mount Gabriel,-36.977139,174.770085,20.3 ± 0.2 thousand years,20.3,21,75,2625,55350,48,702,14313,OpenStreetMap node/9335899398
+V53,Whakamuhu / Glover Park,-36.845912,174.867938,161.0 ± 36.0 thousand years,161,66,3363,11670,64191,1374,4842,25713,OpenStreetMap node/10274565546
